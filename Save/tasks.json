@@ -1,0 +1,53 @@
+{
+  "mainCategories": [
+    {
+      "id": "m1",
+      "name": "工作",
+      "hasIncome": true
+    }
+  ],
+  "subCategories": [
+    {
+      "id": "s1",
+      "mainCategoryId": "m1",
+      "name": "设计"
+    },
+    {
+      "id": "s_1779700356048",
+      "mainCategoryId": "m1",
+      "name": "123"
+    },
+    {
+      "id": "s_1779700360689",
+      "mainCategoryId": "m1",
+      "name": "41"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t_1779700376695",
+      "status": "doing",
+      "subCategoryId": "s_1779700356048",
+      "name": "12",
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779701127578",
+      "status": "todo",
+      "subCategoryId": "s1",
+      "name": "1",
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779701760292",
+      "status": "todo",
+      "subCategoryId": "s1",
+      "name": "12",
+      "hasIncome": true,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    }
+  ]
+}

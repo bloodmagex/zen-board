@@ -1,0 +1,113 @@
+{
+  "mainCategories": [
+    {
+      "id": "m_1779702482992",
+      "name": "工作",
+      "hasIncome": true
+    }
+  ],
+  "subCategories": [
+    {
+      "id": "s_1779707427358",
+      "mainCategoryId": "m_1779702482992",
+      "name": "盛鸿-电科院项目"
+    },
+    {
+      "id": "s_1779707685568",
+      "mainCategoryId": "m_1779702482992",
+      "name": "盛鸿-上栗项目"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t_1779707491517",
+      "status": "done",
+      "subCategoryId": "s_1779707427358",
+      "name": "一度电的意义",
+      "hasIncome": true,
+      "incomeValue": 2000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707616776",
+      "status": "done",
+      "subCategoryId": "s_1779707427358",
+      "name": "电线背后的故事",
+      "hasIncome": true,
+      "incomeValue": 2000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707702390",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "AI拍照大屏幕",
+      "hasIncome": true,
+      "incomeValue": 3000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707721186",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "人生阶梯UI",
+      "hasIncome": true,
+      "incomeValue": 1000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707730835",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "法治足迹",
+      "hasIncome": true,
+      "incomeValue": 3000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707741069",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "签名留言",
+      "hasIncome": true,
+      "incomeValue": 3000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707758543",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "人生棋盘",
+      "hasIncome": true,
+      "incomeValue": 3000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707768964",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "识别犯罪行为",
+      "hasIncome": true,
+      "incomeValue": 3000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    },
+    {
+      "id": "t_1779707779377",
+      "status": "done",
+      "subCategoryId": "s_1779707685568",
+      "name": "未成年人六大保护",
+      "hasIncome": true,
+      "incomeValue": 3000,
+      "startTime": "2026-05-25",
+      "endTime": "2026-05-28"
+    }
+  ]
+}
